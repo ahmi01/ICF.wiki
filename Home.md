@@ -1,4 +1,4 @@
-flowchart TD
+
     A([Start]) --> B[Customer Inquiry<br/>Phone / Website / Email]
 
     B --> C{Was Intake Form Submitted?}
